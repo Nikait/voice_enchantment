@@ -1,0 +1,6 @@
+dataset,n,metric,better,before,after,delta,delta_ci95_low,delta_ci95_high,improved,paper_before,paper_after
+ALL_GSR,503,SNR (dB),up,9.0547,-2.5636,-11.6183,-12.5911,-10.6459,96,,
+ALL_GSR,503,PESQ-WB,up,1.9413,2.0383,0.0970,0.0420,0.1509,340,1.94,2.05
+ALL_GSR,503,LSD,down,1.9860,1.0117,-0.9743,-1.0237,-0.9237,477,2.0,1.01
+ALL_GSR,503,SSIM,up,0.4224,0.4576,0.0352,0.0208,0.0500,313,0.64,0.71
+ALL_GSR,503,ViSQOL,up,2.0148,1.9516,-0.0631,-0.1349,0.0099,254,,
